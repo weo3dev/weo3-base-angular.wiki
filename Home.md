@@ -1,5 +1,5 @@
 # Roadmap
-+ Complete contact form transition to using model format
++ <strike>Complete contact form transition to using model format</strike>
 + Generate work examples from a service, rather than a static html list
 + Add two more sections, "Lab", and "Writings"
 + Writings will be a Wordpress blog; posts will be fed in via a service
