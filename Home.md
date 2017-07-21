@@ -9,3 +9,4 @@
 + Implement Material Design's direction for managing theme colors
 + Add a loader icon with weo3 branding
 + Add subtle transitional animations for sparkle
++ Add sliders for project cost and time estimates to contact form
